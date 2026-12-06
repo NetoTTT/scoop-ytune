@@ -22,8 +22,8 @@
         ]
     ],
     "checkver": {
-        "url": "https://github.com/NetoTTT/YTune/releases.atom",
-        "regex": "releases/tag/tui-v([0-9.]+)"
+        "url": "https://api.github.com/repos/NetoTTT/YTune/releases?per_page=100",
+        "regex": "tag_name.{1,4}tui-v([0-9.]+)"
     },
     "autoupdate": {
         "architecture": {
