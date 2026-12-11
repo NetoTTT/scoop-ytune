@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "YouTube Music in the terminal: album covers, synced lyrics, vim keys, background playback (unofficial)",
     "homepage": "https://github.com/NetoTTT/YTune",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NetoTTT/YTune/releases/download/tui-v0.2.0/ytune-tui_0.2.0_windows_x64.zip",
-            "hash": "688f9ecd41d1bec0c296b5b18f078cd423006f268c500506857fb8cc8bdfd55d",
-            "extract_dir": "ytune-tui_0.2.0_windows_x64"
+            "url": "https://github.com/NetoTTT/YTune/releases/download/tui-v0.2.1/ytune-tui_0.2.1_windows_x64.zip",
+            "hash": "9d15b59a2f431d1b9a083f37b00439db88bb4bf8e61be410bcced87bb019e5ea",
+            "extract_dir": "ytune-tui_0.2.1_windows_x64"
         }
     },
     "bin": [
