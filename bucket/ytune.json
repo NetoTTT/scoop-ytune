@@ -1,13 +1,13 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "description": "Native YouTube Music desktop app with tray, mini player, synced lyrics and Discord presence (unofficial)",
     "homepage": "https://github.com/NetoTTT/YTune",
     "license": "GPL-3.0-only",
     "notes": "Requires the Microsoft Edge WebView2 Runtime (preinstalled on Windows 10/11). Update with 'scoop update ytune'.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NetoTTT/YTune/releases/download/lite-v0.2.1/ytune-lite_0.2.1_x64-setup.exe#/dl.7z",
-            "hash": "b6c311c222df08d3b0bb13e317b0f34ac6665cfb841c8b49dafc4a2003376271"
+            "url": "https://github.com/NetoTTT/YTune/releases/download/lite-v0.2.2/ytune-lite_0.2.2_x64-setup.exe#/dl.7z",
+            "hash": "0903292a2d440b1bfeea758510b23a6cf3dbee1b8984ed9086cfaaea564ec4f5"
         }
     },
     "pre_install": "Remove-Item -LiteralPath \"$dir/`$PLUGINSDIR\", \"$dir/uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
